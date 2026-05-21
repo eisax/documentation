@@ -458,6 +458,8 @@ To process a tip during :ref:`payment <pos/restaurant/bills/payment>`, follow th
    :icon:`fa-heart` :guilabel:`Tip`, add the tip amount, and click :guilabel:`Ok`.
    Finally, :guilabel:`Validate` the payment.
 
+.. _pos/restaurant/tips/add-tips-after-payment:
+
 Tip after payment (US only)
 ---------------------------
 

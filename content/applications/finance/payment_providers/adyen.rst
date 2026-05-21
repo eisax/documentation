@@ -14,7 +14,8 @@ possibilities.
 Adyen configuration
 ===================
 
-#. Create an Adyen account if necessary and log into your Adyen Customer Area.
+#. Create an Adyen account if necessary and log into your `Adyen Customer Area
+   <https://authn-live.adyen.com/authn/ui/login?request=eyJBdXRoblJlcXVlc3QiOnsiYWN0aXZpdHlHcm91cCI6IkJPX0NBIiwiY3JlZHNSZWFzb24iOlsiTG9nZ2luZyBpbiB0byBhcHBsaWNhdGlvbiBjYSJdLCJmb3JjZU5ld1Nlc3Npb24iOiJmYWxzZSIsImZvcmdvdFBhc3N3b3JkVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvbG9iYnlcL3Bhc3N3b3JkLXJlc2V0XC9mb3Jnb3QtcGFzc3dvcmQiLCJyZXF1ZXN0VGltZSI6IjIwMjYtMDUtMjJUMTM6MTQ6MzgrMDI6MDAiLCJyZXF1ZXN0ZWRDcmVkZW50aWFscyI6W3siUmVxdWVzdGVkQ3JlZGVudGlhbCI6eyJhY2NlcHRlZEFjdGl2aXR5IjpbeyJBY2NlcHRlZEFjdGl2aXR5Ijp7ImFjdGl2aXR5R3JvdXAiOiJCT19DQSIsImFjdGl2aXR5VHlwZSI6IklNUExJQ0lUIiwibWlsbGlzZWNvbmRzQWdvIjo5MDAwMDB9fV0sInR5cGUiOiJQQVNTV09SRCJ9fSx7IlJlcXVlc3RlZENyZWRlbnRpYWwiOnsiYWNjZXB0ZWRBY3Rpdml0eSI6W3siQWNjZXB0ZWRBY3Rpdml0eSI6eyJhY3Rpdml0eUdyb3VwIjoiQk9fQ0EiLCJhY3Rpdml0eVR5cGUiOiJHUkFDRV9DT09LSUUiLCJtaWxsaXNlY29uZHNBZ28iOjB9fV0sInR5cGUiOiJUV09fRkFDVE9SIn19XSwicmVxdWVzdGluZ0FwcCI6ImNhIiwicmV0dXJuVXJsIjoiaHR0cHM6XC9cL2NhLWxpdmUuYWR5ZW4uY29tXC9jYVwvY2FcLyIsInNpZ25hdHVyZSI6IlYwMDRTeEtQRlMyNzZMWDV5N01aSGx3SHhHMFRSZHc2aG9GUHZvUHhjOXpSSktQTT0ifX0%3D>`_.
 
    .. tip::
       Log into your **Test account** to try the integration without charging customers.
@@ -23,19 +24,19 @@ Adyen configuration
 #. `Contact the Adyen support team <https://docs.adyen.com/platforms/quickstart-guide/support#contact-adyen-support>`_
    to enable the **Multiple partial capture** feature.
 #. In the Adyen Customer Area, go to :menuselection:`Developers --> API credentials` and click the
-   relevant API credential user name in the list or click :guilabel:`Create new credential` to
-   create a new one.
+   relevant API credential user name in the list or click :icon:`fa-plus-circle` :guilabel:`Create
+   new credential` to create a new one.
 #. In the :guilabel:`Server settings` section, click :guilabel:`Generate API key`, then click the
    :icon:`fa-copy` (:guilabel:`Copy API key`) icon and save the value for the
    :ref:`payment_providers/adyen/configure_odoo` step.
-#. In the :guilabel:`Client settings` section, click :guilabel:`Generate client key`, then
-   click the :icon:`fa-copy` (:guilabel:`Copy API key`) icon and save the value for
-   the :ref:`payment_providers/adyen/configure_odoo` step.
+#. In the :guilabel:`Client settings` section, click :guilabel:`Generate client key`, then click the
+   :icon:`fa-copy` (:guilabel:`Copy client key`) icon and save the value for the
+   :ref:`payment_providers/adyen/configure_odoo` step.
 #. Enter your Odoo website URL in the :guilabel:`Add allowed origins` field, then click
    :guilabel:`Add`.
 #. Click :guilabel:`Save changes` at the bottom of the page.
-#. Go to :menuselection:`Developers --> Webhooks` in the left menu and click :guilabel:`Create new
-   webhook`.
+#. Go to :menuselection:`Developers --> Webhooks` in the left menu and click :icon:`fa-plus-circle`
+   :guilabel:`Create new webhook`.
 #. In the :guilabel:`Create new webhook` popup, click :guilabel:`Add` on to the :guilabel:`Standard
    webhook` line.
 #. On the :guilabel:`Webhook generation` form, in the :guilabel:`Server configuration` section,
@@ -53,9 +54,10 @@ Odoo configuration
 ==================
 
 #. :ref:`Navigate to the Adyen payment provider<payment_providers/add_new>`.
-#. Fill in the :guilabel:`Merchant account`, :guilabel:`API Key`, :guilabel:`Client Key`,
-   :guilabel:`HMAC Key`, and :guilabel:`API URL Prefix` fields with the values saved at the
-   :ref:`Adyen configuration step <payment_providers/adyen/configure_dashboard>`.
+#. Fill in the :ref:`Merchant account <adyen/merchant-account>`, :guilabel:`API Key`,
+   :guilabel:`Client Key`, :guilabel:`HMAC Key`, and :guilabel:`API URL Prefix` fields with the
+   values saved at the :ref:`Adyen configuration step
+   <payment_providers/adyen/configure_dashboard>`.
 #. Configure the remaining options as needed.
 #. Set the :guilabel:`State` field to :guilabel:`Enabled`.
 

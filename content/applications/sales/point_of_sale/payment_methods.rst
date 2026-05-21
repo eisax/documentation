@@ -52,6 +52,9 @@ Methods`, click :guilabel:`New`, and follow the next steps:
    - Use a dedicated :ref:`cash journal <accounting/journals/cash>` to record cash payments.
    - Always set the :guilabel:`Journal` to :guilabel:`Bank` when :ref:`configuring a payment
      terminal <pos/terminals/configuration>`.
+   - After creating a payment method, you can assign it to a specific POS in the :ref:`POS settings
+     <pos/use/settings>` by selecting it under :guilabel:`Payment Methods` in :guilabel:`Payment`
+     section.
 
 .. cards::
 
