@@ -35,6 +35,10 @@ it in, click :guilabel:`Save`, and then :guilabel:`Setup` to configure it furthe
 Taxes
 =====
 
+.. important::
+   When submitting your tax returns, ensure to use XML or VAT format files. These are the only file
+   formats accepted by the Belgian tax authorities.
+
 Default Belgian taxes are created automatically when the :guilabel:`Belgium - Accounting` and
 the :guilabel:`Belgium - Accounting Reports` modules are installed. Each tax impacts the Belgian
 :guilabel:`Tax Report`, available by going to :menuselection:`Accounting --> Reporting -->
@@ -79,9 +83,32 @@ the tax amount and allocates it to the corresponding accounts based on the tax r
    .. image:: belgium/deductible-tax.png
       :alt: Example of not-fully deductible tax
 
+Vehicle tax deduction
+---------------------
+
+.. note::
+   To see the tax deductibility on a vehicle, the **Belgium - Disallowed Expenses Fleet** module
+   must be :doc:`installed <../../general/apps_modules>`.
+
+A vehicle's tax deductibility rate varies depending on its type (car or bicycle) and several
+factors, such as fuel type, CO2 emissions, engine power, etc.
+
+To view the **tax deductibility percentage** for a specific vehicle, open the **Fleet** app,
+navigate to :menuselection:`Configuration --> Models`, and select a vehicle model. Locate the
+:guilabel:`Tax Deduction` field, which is found under the :guilabel:`Engine` section for cars, or
+the :guilabel:`Fiscality` section for bicycles.
+
+.. important::
+   The :guilabel:`Tax Deduction` field is strictly **informative** and is computed automatically
+   based on the vehicle's specifications. It is **not** used for any automated calculations within
+   the **Accounting** app and should not be confused with the :ref:`tax rate deductibility
+   <belgium/non-deductible>` used on tax grids. Instead, your accountant can reference this field to
+   manually apply the correct deductible rate to invoices or disallowed expenses.
+
 .. seealso::
-  - :doc:`Taxes <../accounting/taxes>`
-  - :doc:`../accounting/reporting/tax_returns`
+   - :doc:`Taxes <../accounting/taxes>`
+   - :doc:`../accounting/reporting/tax_returns`
+   - :doc:`Fleet: Models and Manufacturers <../../hr/fleet/models>`
 
 .. _belgium/reports:
 
