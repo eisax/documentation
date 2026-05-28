@@ -41,7 +41,7 @@ msgstr ""
 "Project-Id-Version: Odoo 18.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-22 17:35+0000\n"
-"PO-Revision-Date: 2026-05-27 23:20+0000\n"
+"PO-Revision-Date: 2026-05-28 23:20+0000\n"
 "Last-Translator: \"Fernanda Alvarez (mfar)\" <mfar@odoo.com>\n"
 "Language-Team: Spanish (Latin America) <https://translate.odoo.com/projects/"
 "odoo-19-doc/finance/es_419/>\n"
@@ -13974,6 +13974,8 @@ msgid ""
 "Each account is identified by its :guilabel:`Code` and :guilabel:`Account "
 "Name`, which also indicate the account's purpose."
 msgstr ""
+"Puedes identificar cada cuenta por su :guilabel:`código` y "
+":guilabel:`nombre`, que también indica el propósito de la cuenta."
 
 #: ../../content/applications/finance/accounting/get_started/chart_of_accounts.rst:47
 msgid "Type"
@@ -13984,6 +13986,8 @@ msgid ""
 "Correctly configuring the account's :guilabel:`Type` is critical as it "
 "serves multiple purposes:"
 msgstr ""
+"Configurar el :guilabel:`tipo` de la cuenta de forma correcta es "
+"indispensable, ya que cumple varias funciones:"
 
 #: ../../content/applications/finance/accounting/get_started/chart_of_accounts.rst:51
 msgid "Provide information on the account's purpose and behavior"
@@ -14285,10 +14289,15 @@ msgid ""
 "To **automate** entries, click :guilabel:`View` on an account line and go to "
 "the :guilabel:`Automation` tab."
 msgstr ""
+"Los tipos de cuenta :guilabel:`Activos fijos` y :guilabel:`Activos no "
+"corrientes` pueden **automatizar** la creación de asientos de :ref:`activos "
+"<assets-automation>`. Para **automatizar** los asientos, haz clic en "
+":guilabel:`Ver` en una línea de cuenta y ve a la pestaña "
+":guilabel:`Automatización`."
 
 #: ../../content/applications/finance/accounting/get_started/chart_of_accounts.rst:108
 msgid "There are three options for the :guilabel:`Automation` tab:"
-msgstr ""
+msgstr "La pestaña :guilabel:`Automatización` incluye tres opciones:"
 
 #: ../../content/applications/finance/accounting/get_started/chart_of_accounts.rst:110
 msgid ":guilabel:`No`: this is the default value. Nothing happens."
@@ -14325,6 +14334,9 @@ msgid ""
 "Taxes` to be applied when this account is chosen for a product sale or "
 "purchase."
 msgstr ""
+"En el menú :guilabel:`Vista` de una cuenta, selecciona los "
+":guilabel:`impuestos predeterminados` que se aplicarán al seleccionar esta "
+"cuenta para la venta o compra de un producto."
 
 #: ../../content/applications/finance/accounting/get_started/chart_of_accounts.rst:125
 msgid "Tags"
@@ -15362,6 +15374,8 @@ msgid ""
 "<accounting/year-end/appropriation>`): Use the weighted average exchange "
 "rate."
 msgstr ""
+"Cuentas de resultados (incluidas las :ref:`cuentas de asignación <accounting/"
+"year-end/appropriation>`): Usan la tasa de cambio promedio ponderada."
 
 #: ../../content/applications/finance/accounting/get_started/consolidation.rst:131
 msgid ""
@@ -20143,6 +20157,9 @@ msgid ""
 "Annual reports document annual financial performance, operational "
 "challenges, and organizational achievements for stakeholder review."
 msgstr ""
+"Los reportes anuales documentan el desempeño financiero anual, los desafíos "
+"operativos y los logros organizacionales para revisión de las partes "
+"interesadas."
 
 #: ../../content/applications/finance/accounting/reporting/annual-report.rst:8
 msgid ""
@@ -20152,12 +20169,20 @@ msgid ""
 "PDF files <accounting/annual-report/additional-content>`, and :ref:`export "
 "the report as a PDF <accounting/annual-report/export>` for distribution."
 msgstr ""
+"Odoo :ref:`genera reportes anuales <accounting/annual-report/creation>` a "
+"partir de plantillas preconfiguradas. Los usuarios pueden :ref:`editar y "
+"personalizar <accounting/annual-report/edit>` el contenido, :ref:`agregar "
+"más contenido o subir archivos PDF <accounting/annual-report/additional-"
+"content>` y :ref:`exportar el reporte como PDF <accounting/annual-report/"
+"export>` para compartirlo."
 
 #: ../../content/applications/finance/accounting/reporting/annual-report.rst:14
 msgid ""
 "The annual report is edited using the :doc:`Knowledge app <../../../"
 "productivity/knowledge>` interface from within the Accounting app."
 msgstr ""
+"El reporte anual se edita desde la interfaz de la aplicación :doc:`Artículos "
+"<../../../productivity/knowledge>` dentro de la aplicación Contabilidad."
 
 #: ../../content/applications/finance/accounting/reporting/annual-report.rst:20
 msgid "Create an annual report"
@@ -32274,7 +32299,7 @@ msgstr ""
 
 #: ../../content/applications/finance/expenses/approve_expenses.rst:3
 msgid "Process expenses"
-msgstr ""
+msgstr "Procesar gastos"
 
 #: ../../content/applications/finance/expenses/approve_expenses.rst:5
 msgid ""
@@ -32299,7 +32324,7 @@ msgstr ""
 
 #: ../../content/applications/finance/expenses/approve_expenses.rst:13
 msgid "View expenses"
-msgstr ""
+msgstr "Ver gastos"
 
 #: ../../content/applications/finance/expenses/approve_expenses.rst:15
 msgid ""
@@ -32400,7 +32425,7 @@ msgstr ""
 
 #: ../../content/applications/finance/expenses/approve_expenses.rst:75
 msgid "Refuse expenses"
-msgstr ""
+msgstr "Rechazar gastos"
 
 #: ../../content/applications/finance/expenses/approve_expenses.rst:77
 msgid ""
@@ -34960,7 +34985,7 @@ msgstr ""
 
 #: ../../content/applications/finance/expenses/reimburse.rst:47
 msgid ":doc:`Payslips <../../hr/payroll/payslips>`"
-msgstr ""
+msgstr ":doc:`Recibos de nómina <../../hr/payroll/payslips>`"
 
 #: ../../content/applications/finance/expenses/reimburse.rst:52
 msgid "Reimburse individually"
@@ -49225,7 +49250,7 @@ msgstr ""
 
 #: ../../content/applications/finance/fiscal_localizations/croatia.rst:22
 msgid ":guilabel:`Croatia - Accounting`"
-msgstr ""
+msgstr ":guilabel:`Croacia - Contabilidad`"
 
 #: ../../content/applications/finance/fiscal_localizations/croatia.rst:23
 msgid "`l10n_hr`"
@@ -49528,7 +49553,7 @@ msgstr ""
 
 #: ../../content/applications/finance/fiscal_localizations/croatia.rst:180
 msgid "Rejecting an invoice"
-msgstr ""
+msgstr "Rechazar una factura"
 
 #: ../../content/applications/finance/fiscal_localizations/croatia.rst:182
 msgid ""
@@ -82940,7 +82965,7 @@ msgstr ":doc:`DPO Pay <payment_providers/dpo>`"
 
 #: ../../content/applications/finance/payment_providers.rst:113
 msgid ":doc:`ECPay <payment_providers/ecpay>`"
-msgstr ""
+msgstr ":doc:`ECPay <payment_providers/ecpay>`"
 
 #: ../../content/applications/finance/payment_providers.rst:119
 msgid ":doc:`Flutterwave <payment_providers/flutterwave>`"
@@ -85443,7 +85468,7 @@ msgstr ""
 #: ../../content/applications/finance/payment_providers/ecpay.rst:28
 msgid ""
 ":ref:`Navigate to the payment provider ECPay <payment_providers/add_new>`."
-msgstr ""
+msgstr ":ref:`Ve al proveedor de pagos ECPay <payment_providers/add_new>`."
 
 #: ../../content/applications/finance/payment_providers/ecpay.rst:29
 msgid ""
@@ -85912,9 +85937,9 @@ msgid ""
 "transactions) and save it for the :ref:`payment_providers/mollie/"
 "configure_odoo` step."
 msgstr ""
-":guilabel:`Copia` la :guilabel:`clave API activa` (o la :guilabel:`clave API "
-"de prueba` si quieres probar la integración sin afectar transacciones "
-"activas) y guárdala para el paso :ref:`payment_providers/mollie/"
+":guilabel:`Copia` la :guilabel:`clave API real` (o la :guilabel:`clave API "
+"de prueba` si quieres probar la integración sin afectar las transacciones "
+"reales) y guárdala para el paso :ref:`payment_providers/mollie/"
 "configure_odoo`."
 
 #: ../../content/applications/finance/payment_providers/mollie.rst:25
