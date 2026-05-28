@@ -51,14 +51,64 @@ optional products at once when using this form by clicking their checkboxes and 
 .. image:: optional_products/search-optional-products-form.png
    :alt: The Search: Optional Products form accessed by clicking Search more...
 
+Enabling automatic suggestions for optional products
+====================================================
+
+Using an :doc:`../../../websites/ecommerce` integration, the **Sales** app can automate the
+generation of suggested products for :guilabel:`Optional Products`, :guilabel:`Accessory Products`,
+and :guilabel:`Alternative Products`.
+
+Configuration
+-------------
+
+To enable the feature, install the **eCommerce** module, then navigate to :menuselection:`Website
+app --> Configuration --> Settings`. Tick the :guilabel:`Automate suggested products` checkbox in
+the *eCommerce* section.
+
+.. image:: optional_products/automate-suggested-products-checkbox.png
+   :alt: Enabled Automate suggested products checkbox on the Website settings page.
+
+Automation rules and use
+------------------------
+
+Automatic suggestions for the :guilabel:`Optional Products`, :guilabel:`Accessory Products`, and
+:guilabel:`Alternative Products` follow several rules:
+
+- The products must be in the same sales order at least twice within the last five years.
+- Cannot be a combo item.
+- The product with the highest sales price is designated as the main product, and products with
+  lower sales prices are designated as optional and accessory products.
+- The :guilabel:`Alternative Products` are based on the shared :ref:`Categories
+  <ecommerce/categories_variants/categories>` set on the *eCommerce* tab.
+
+  .. tip::
+     :guilabel:`Alternative Products` suggestions are sorted by a score. The score is based on the
+     most shared categories and attributes. The suggestions are then mixed to prevent repeated
+     product suggestions with the same score.
+
+The :guilabel:`Automate suggested products` feature applies to every confirmed sales order once
+enabled. The automatic suggestions update once a week after the date it’s enabled.
+
+Once sufficient historical sales order data is available, the fields are populated automatically.
+For :guilabel:`Optional Products`, there is a max of two suggestions and :guilabel:`Accessory
+Products` has a limit of one.
+
+The fields can be manually changed. Once any field is manually changed, the automatic suggestions
+stop for all fields. To restart the automation or force a suggestion update, navigate to
+:menuselection:`Sales app --> Products --> Products`. Select a product, click the :icon:`fa-cog`
+:guilabel:`(Actions)` icon, and select :guilabel:`Update suggested products`.
+
+.. image:: optional_products/update-suggested-products-option.png
+   :alt: The a product form's Action submenu showing the Update suggested products option.
+
 Setting optional product sections in quotations
 ===============================================
 
 When developing a quotation for customers, entire sections of the quotation can be set as optional
 products, even if they haven't been configured in the product form. To create a section, click the
 :guilabel:`Add a section` link and enter its desired name in the :guilabel:`Enter a description`
-field. Click the :icon:`fa-ellipsis-v` :guilabel:`(drop-down menu)` and choose :icon:`fa-list`
-:guilabel:`Set Optional`.
+field. Click the :icon:`fa-ellipsis-v` :guilabel:`(drop-down menu)` and choose
+:icon:`fa-dot-circle-o` :guilabel:`Set Optional`.
 
 .. image:: optional_products/set-optional-dropdown.png
    :alt: The dropdown menu with the "Set Optional" text highlighted.
