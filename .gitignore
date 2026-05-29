@@ -9,3 +9,5 @@ _build/
 
 # Dependencies
 odoo
+config.bat
+node_modules

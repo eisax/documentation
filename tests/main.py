@@ -10,6 +10,8 @@ import sphinxlint
 import checkers
 
 
+import utils.transport
+import utils.session
 CUSTOM_RST_DIRECTIVES = [
     'card', 'cards',  # cards
     'example', 'exercise',  # custom_admonitions
